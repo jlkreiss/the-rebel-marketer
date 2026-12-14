@@ -46,7 +46,7 @@ Pour une ouverture circulaire de diamètre mesuré *D* en mm : **hauteur de réf
 
 ## License / Licence
 
-© 2026 [The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer), TRM Open Hardware Studio. Original text and tables / Texte et tableaux originaux : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The linked manual, spreadsheet and hardware retain their own terms.
+© 2026 [The Rebel Marketer](https://therebelmarketer.jlkreiss.com), TRM Open Hardware Studio. Original text and tables / Texte et tableaux originaux : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The linked manual, spreadsheet and hardware retain their own terms.
 
 [manual]: https://3dpaws.comet.ucar.edu/building-3d-paws/building-the-core-instruments/tipping-bucket-rain-gauge
 [official-sheet]: https://docs.google.com/spreadsheets/d/1zfsArjV74BdeZ6WYWBsjU9aRDrJ3M1A3qX7iNRu8XcM/view
