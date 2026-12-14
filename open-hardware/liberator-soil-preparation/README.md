@@ -48,4 +48,4 @@
 - [Open Source Ecology: Soil Preparation for CEB](https://wiki.opensourceecology.org/wiki/Soil_Preparation_for_CEB)
 - [Auroville Earth Institute: Quality Control](https://dev.earth-auroville.com/quality-control/)
 
-© 2026 [The Rebel Marketer](https://therebelmarketer00.wixsite.com/the-rebel-marketer), TRM Open Hardware Studio. Original worksheet text and tables / Texte et tableaux originaux : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). External resources and press designs are not included or relicensed. Independent contribution; no endorsement by the referenced projects is implied.
+© 2026 [The Rebel Marketer](https://therebelmarketer.jlkreiss.com), TRM Open Hardware Studio. Original worksheet text and tables / Texte et tableaux originaux : [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). External resources and press designs are not included or relicensed. Independent contribution; no endorsement by the referenced projects is implied.
