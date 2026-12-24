@@ -8,3 +8,9 @@ d2133eb0f4916207054e9be720ae25ae5d498e4a5bb1446d52924d5d988a08b6  TRM-Lost-Your-
 0edc9a418400dacf195408c21a1dc92b7ada02540bc900994f3f6ab82d6ed7ec  TRM-Perte-Compte-Principal-Plan-Urgence-France-v01.epub
 483ea487c1d4776afb0dec1fcb0e20899697a7da39a21515f1fef22744948c1e  TRM-Compte-Principal-Guide-FR-v01.pdf
 db227aa65ac1a0d1d77d0c1cb450117fe463ee2815b9c3f16526075ced2df1ef  TRM-Compte-Principal-Guide-FR-v01.epub
+b0915ea7d8b7f9a76004ef6969a58c7e2da8e0b49f24e5119a77a6e83bff6939  TRM-Compte-Principal-Guide-FR-v02.epub
+b156055df8f9e5c6d741db2d2acbd1bc047cfc49e941356c4a5eddf31ad532d5  TRM-Compte-Principal-Guide-FR-v02.pdf
+257825c7dd1c24bfb193ca8938a1378d8f3e5682584af1f133803d05417e4703  TRM-Lost-Your-Main-Account-rev04.epub
+c01aa5a049f27363212457f4bf08fe344ba7ae679d0b72eba9c95bf8054a24d6  TRM-Lost-Your-Main-Account-rev04.pdf
+d05db3641b648132603f9a476cfb60e84b5e4c522d0fd0d03ed64a7cf306ba32  TRM-Perte-Compte-Principal-Plan-Urgence-France-v02.epub
+dccb26a2ea2c9bc9905ccb02389a762f7dd998b7b29f98377cb257b8af7a7fda  TRM-Perte-Compte-Principal-Plan-Urgence-France-v02.pdf
